@@ -1,0 +1,32 @@
+{
+  "name": "nexus-permission-console",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "type-check": "vue-tsc --noEmit"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.8",
+    "sass": "^1.102.0",
+    "typescript": "~6.0.2",
+    "vite": "^8.2.0",
+    "vue-tsc": "^3.3.9"
+  },
+  "dependencies": {
+    "@element-plus/icons-vue": "^2.3.2",
+    "@fontsource/inter": "^5.3.0",
+    "@fontsource/inter-tight": "^5.3.0",
+    "@fontsource/jetbrains-mono": "^5.3.0",
+    "axios": "^1.19.0",
+    "element-plus": "^2.14.4",
+    "gsap": "^3.15.0",
+    "ogl": "^1.0.11",
+    "pinia": "^4.0.2",
+    "vue": "^3.5.41",
+    "vue-router": "^4.6.4"
+  }
+}

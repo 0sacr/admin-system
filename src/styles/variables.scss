@@ -1,0 +1,69 @@
+// ===== 设计 Token:霓虹绿单主题(对齐 nexus-landing-v2)=====
+:root {
+  // 背景层级(以 #1A1B1D 为基底,逐层提亮)
+  --bg-base: #1a1b1d;        // 页面底色 --ground
+  --bg-panel: #1f2022;       // 一级面板 --surface-1(侧边栏/顶栏)
+  --bg-elevated: #242528;    // 二级面板 --surface-2(卡片)
+  --bg-hover: #2c2d30;       // 三级面板 --surface-3(悬浮态)
+
+  // 边框(淡白色半透明)
+  --border-subtle: rgba(255, 255, 255, 0.06);
+  --border-default: rgba(255, 255, 255, 0.09);
+  --border-strong: rgba(255, 255, 255, 0.16);
+
+  // 文字层级
+  --text-primary: #fafafa;
+  --text-secondary: #a1a1a1;
+  --text-tertiary: #6b6b6b;
+  --text-disabled: #3d3d3d;
+
+  // 主色:霓虹绿
+  --accent: #0fdc78;
+  --accent-hover: #3fe896;
+  --accent-active: #0bc065;
+  --accent-soft: rgba(15, 220, 120, 0.12);
+  --accent-glow: rgba(15, 220, 120, 0.2);
+
+  // 语义色(克制使用)
+  --success: #0fdc78;
+  --warning: #f5a623;
+  --danger: #ff5c5c;
+  --info: #6b9eff;
+
+  // 字体(对齐 v2)
+  --font-sans: 'Inter', 'Inter Tight', -apple-system, BlinkMacSystemFont,
+    'PingFang SC', 'Microsoft YaHei', sans-serif;
+  --font-display: 'Inter Tight', 'Inter', 'PingFang SC', sans-serif;
+  --font-mono: 'JetBrains Mono', 'SF Mono', 'Cascadia Code', Consolas,
+    monospace;
+
+  // 圆角(对齐 v2)
+  --radius-sm: 6px;
+  --radius: 8px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+
+  // 间距
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+
+  // 过渡(对齐 v2)
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --duration-fast: 200ms;
+  --duration: 220ms;
+
+  // 布局
+  --sidebar-width: 240px;
+  --sidebar-collapsed: 64px;
+  --header-height: 56px;
+}
